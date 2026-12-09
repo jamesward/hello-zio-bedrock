@@ -2,14 +2,14 @@ scalaVersion := "3.10.1"
 
 name := "hello-zio-bedrock"
 
-libraryDependencies += "com.jamesward" %% "zio-bedrock" % "0.2.0"
+libraryDependencies += "com.jamesward" %% "zio-bedrock" % "0.2.1"
 
 fork := true
 
 // SkillsJars: extract agent Skills with `./sbta extractSkillsJars`
 skillsJarsOutputDir := Some(file(".kiro/skills"))
 
-libraryDependencies += "com.jamesward" % "skills" % "0.0.30" % Skills
+libraryDependencies += "com.jamesward" % "skills" % "0.0.31" % Skills
 
 scalacOptions ++= Seq(
   "-language:strictEquality",
