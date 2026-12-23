@@ -1,1 +1,1 @@
-addSbtPlugin("com.skillsjars" % "skillsjars-sbt-plugin" % "0.1.0")
+addSbtPlugin("com.skillsjars" % "skillsjars-sbt-plugin" % "0.1.1")
